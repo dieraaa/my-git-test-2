@@ -8,5 +8,10 @@
 <body>
     <h1>Coba Git Remote V2</h1>
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae aliquam natus dolorem dolore maiores sed id. Sed, quia accusamus culpa molestias quibusdam assumenda perspiciatis aperiam, porro quasi sint autem dolore!</p>
+    <ul>
+        <li>satu</li>
+        <li>dua</li>
+        <li>tiga</li>
+    </ul>
 </body>
 </html>
